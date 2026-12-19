@@ -1,0 +1,15 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+/geoflow/vendor
+/geoflow/node_modules
+/geoflow/.env
+/geoflow/.env.*
+!/geoflow/.env.example
+!/geoflow/.env.prod.example
+!/geoflow/.env.ui-v3.example
+/geoflow/storage/logs/*
+!/geoflow/storage/logs/.gitignore
+/geoflow/storage/app/private/*
+/geoflow/bootstrap/cache/*.php

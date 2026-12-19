@@ -1,0 +1,22 @@
+# 备份时虚拟机 PHP 环境（Ubuntu，PHP 8.3.6 CLI）
+# 恢复时确保 php -m 包含以下模块（尤其是 pdo_pgsql / pgsql / redis / zip / gd / intl / mbstring / xml / curl / openssl / sodium / bcmath / exif / pcntl）
+bcmath
+ctype
+curl
+dom
+exif
+fileinfo
+gd
+iconv
+igbinary
+intl
+mbstring
+openssl
+pcntl
+pdo_pgsql
+pgsql
+posix
+redis
+sodium
+xsl
+zip

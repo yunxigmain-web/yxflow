@@ -1,0 +1,19 @@
+[Unit]
+Description=GEOFlow AI quality worker
+After=network-online.target redis-server.service docker.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=www-data
+Group=www-data
+WorkingDirectory=/opt/geoflow
+ExecStart=/usr/bin/php -d memory_limit=256M /opt/geoflow/artisan geoflow:work-ai-quality front
+Restart=always
+RestartSec=5
+TimeoutStopSec=260
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

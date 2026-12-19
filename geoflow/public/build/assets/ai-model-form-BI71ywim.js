@@ -1,0 +1,1 @@
+const l=e=>{if(!e)return()=>{};const a=e.querySelector('[name="model_type"]'),o=e.querySelector("[data-max-tokens-field]"),t=e.querySelector('[name="max_tokens"]'),i=e.dataset.supportsMaxTokens==="true",s=()=>{if(!o||!t)return;const n=i&&a?.value==="chat";o.classList.toggle("hidden",!n),t.disabled=!n,n||(t.value="")};return a?.addEventListener("change",s),s(),s};export{l as i};

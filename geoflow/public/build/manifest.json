@@ -1,0 +1,212 @@
+{
+  "_ai-model-form-BI71ywim.js": {
+    "file": "assets/ai-model-form-BI71ywim.js",
+    "name": "ai-model-form"
+  },
+  "_purify.es-BGCr_sdL.js": {
+    "file": "assets/purify.es-BGCr_sdL.js",
+    "name": "purify.es"
+  },
+  "resources/css/app.css": {
+    "file": "assets/app-Cu_brTOJ.css",
+    "src": "resources/css/app.css",
+    "isEntry": true,
+    "name": "app",
+    "names": [
+      "app.css"
+    ]
+  },
+  "resources/js/admin/ai-model-create.js": {
+    "file": "assets/ai-model-create-BXDCJa_o.js",
+    "name": "ai-model-create",
+    "src": "resources/js/admin/ai-model-create.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_ai-model-form-BI71ywim.js"
+    ]
+  },
+  "resources/js/admin/ai-model-edit.js": {
+    "file": "assets/ai-model-edit-BDFnBOEk.js",
+    "name": "ai-model-edit",
+    "src": "resources/js/admin/ai-model-edit.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_ai-model-form-BI71ywim.js"
+    ]
+  },
+  "resources/js/admin/ai-models-index.js": {
+    "file": "assets/ai-models-index-Bp5q4k7I.js",
+    "name": "ai-models-index",
+    "src": "resources/js/admin/ai-models-index.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/admin/ai-prompt-test.js": {
+    "file": "assets/ai-prompt-test-BXwvH318.js",
+    "name": "ai-prompt-test",
+    "src": "resources/js/admin/ai-prompt-test.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_purify.es-BGCr_sdL.js"
+    ]
+  },
+  "resources/js/admin/ai-quality-retrieval-selector.js": {
+    "file": "assets/ai-quality-retrieval-selector-DUfGWqtq.js",
+    "name": "ai-quality-retrieval-selector",
+    "src": "resources/js/admin/ai-quality-retrieval-selector.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/admin/ai-source-providers-index.js": {
+    "file": "assets/ai-source-providers-index-CLm2g3yd.js",
+    "name": "ai-source-providers-index",
+    "src": "resources/js/admin/ai-source-providers-index.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/admin/ai-workspace.js": {
+    "file": "assets/ai-workspace-DljFUbwZ.js",
+    "name": "ai-workspace",
+    "src": "resources/js/admin/ai-workspace.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_purify.es-BGCr_sdL.js"
+    ]
+  },
+  "resources/js/admin/analytics.js": {
+    "file": "assets/analytics-Ci-4CP5F.js",
+    "name": "analytics",
+    "src": "resources/js/admin/analytics.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/admin/article-ai-optimization.js": {
+    "file": "assets/article-ai-optimization-D4r0xXrI.js",
+    "name": "article-ai-optimization",
+    "src": "resources/js/admin/article-ai-optimization.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/admin/article-ai-quality-collapse.js": {
+    "file": "assets/article-ai-quality-collapse-CdgCvxpJ.js",
+    "name": "article-ai-quality-collapse",
+    "src": "resources/js/admin/article-ai-quality-collapse.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/admin/article-ai-quality-progress.js": {
+    "file": "assets/article-ai-quality-progress-CZDFcO_D.js",
+    "name": "article-ai-quality-progress",
+    "src": "resources/js/admin/article-ai-quality-progress.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/admin/article-create-assistant.js": {
+    "file": "assets/article-create-assistant-CAN7o0n8.js",
+    "name": "article-create-assistant",
+    "src": "resources/js/admin/article-create-assistant.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/admin/atomic-fact-generation.js": {
+    "file": "assets/atomic-fact-generation-CaqIugqx.js",
+    "name": "atomic-fact-generation",
+    "src": "resources/js/admin/atomic-fact-generation.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/admin/library-detail-actions.js": {
+    "file": "assets/library-detail-actions-BPAeEcIm.js",
+    "name": "library-detail-actions",
+    "src": "resources/js/admin/library-detail-actions.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/admin/manual-publications.js": {
+    "file": "assets/manual-publications-DbNdufBW.js",
+    "name": "manual-publications",
+    "src": "resources/js/admin/manual-publications.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/admin/materials-standalone.js": {
+    "file": "assets/materials-standalone-AX_Qe1D9.js",
+    "name": "materials-standalone",
+    "src": "resources/js/admin/materials-standalone.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/admin/system-updates.js": {
+    "file": "assets/system-updates-CqCluqVl.js",
+    "name": "system-updates",
+    "src": "resources/js/admin/system-updates.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/admin/task-form.js": {
+    "file": "assets/task-form-Brs976VP.js",
+    "name": "task-form",
+    "src": "resources/js/admin/task-form.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/admin/task-index-readiness.js": {
+    "file": "assets/task-index-readiness-Cb1Rh1HJ.js",
+    "name": "task-index-readiness",
+    "src": "resources/js/admin/task-index-readiness.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/admin/title-generation-form.js": {
+    "file": "assets/title-generation-form-CxTFq2Sq.js",
+    "name": "title-generation-form",
+    "src": "resources/js/admin/title-generation-form.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/admin/title-generation-progress.js": {
+    "file": "assets/title-generation-progress-BlEHUu_s.js",
+    "name": "title-generation-progress",
+    "src": "resources/js/admin/title-generation-progress.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/admin/url-change.js": {
+    "file": "assets/url-change-DivbIzhB.js",
+    "name": "url-change",
+    "src": "resources/js/admin/url-change.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/app.js": {
+    "file": "assets/app-DWpSfeom.js",
+    "name": "app",
+    "src": "resources/js/app.js",
+    "isEntry": true,
+    "imports": [
+      "resources/js/pwa.js"
+    ],
+    "dynamicImports": [
+      "resources/js/echo.js",
+      "resources/js/admin/article-create-assistant.js",
+      "resources/js/admin/ai-prompt-test.js",
+      "resources/js/admin/url-change.js",
+      "resources/js/admin/manual-publications.js",
+      "resources/js/admin/analytics.js",
+      "resources/js/admin/system-updates.js",
+      "resources/js/admin/ai-workspace.js",
+      "resources/js/admin/ai-model-create.js",
+      "resources/js/admin/ai-model-edit.js",
+      "resources/js/admin/ai-models-index.js",
+      "resources/js/admin/ai-source-providers-index.js",
+      "resources/js/admin/task-form.js",
+      "resources/js/admin/ai-quality-retrieval-selector.js",
+      "resources/js/admin/task-index-readiness.js",
+      "resources/js/admin/title-generation-progress.js",
+      "resources/js/admin/article-ai-quality-progress.js",
+      "resources/js/admin/article-ai-quality-collapse.js",
+      "resources/js/admin/article-ai-optimization.js",
+      "resources/js/admin/title-generation-form.js",
+      "resources/js/admin/materials-standalone.js",
+      "resources/js/admin/library-detail-actions.js",
+      "resources/js/admin/atomic-fact-generation.js"
+    ],
+    "css": [
+      "assets/app-CaCRRn8h.css"
+    ]
+  },
+  "resources/js/echo.js": {
+    "file": "assets/echo-HSuwLJeP.js",
+    "name": "echo",
+    "src": "resources/js/echo.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/pwa.js": {
+    "file": "assets/pwa-njVn71ip.js",
+    "name": "pwa",
+    "src": "resources/js/pwa.js",
+    "isEntry": true
+  }
+}

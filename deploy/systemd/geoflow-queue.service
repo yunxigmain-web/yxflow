@@ -1,0 +1,19 @@
+[Unit]
+Description=GEOFlow queue worker
+After=network-online.target redis-server.service docker.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=www-data
+Group=www-data
+WorkingDirectory=/opt/geoflow
+ExecStart=/usr/bin/php /opt/geoflow/artisan queue:work redis --queue=system-updates,geoflow,distribution,theme-replication,knowledge,default --sleep=1 --tries=1 --timeout=930 --memory=128 --max-jobs=100 --max-time=3600
+Restart=always
+RestartSec=5
+TimeoutStopSec=960
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target
